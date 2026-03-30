@@ -1,0 +1,294 @@
+{
+  "project": "claude-ai-clone",
+  "created_by": "Planner Agent",
+  "created_at": "2026-03-30T13:00:00.000Z",
+  "version": "1.0.0",
+  "metadata": {
+    "total_features": 15,
+    "passing_features": 0,
+    "failing_features": 15,
+    "last_updated": "2026-03-30T13:00:00.000Z",
+    "last_updated_by": "Planner Agent"
+  },
+  "features": [
+    {
+      "id": "feat-001",
+      "category": "functional",
+      "priority": 1,
+      "description": "User can open the app and see a welcome chat interface with an input box",
+      "steps": [
+        "Navigate to http://localhost:3000",
+        "Verify the page loads without errors",
+        "Verify a chat area is displayed with a welcome message",
+        "Verify a text input box is visible at the bottom of the page",
+        "Verify a send button is present next to the input box"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "Foundation feature — all other features depend on this"
+    },
+    {
+      "id": "feat-002",
+      "category": "functional",
+      "priority": 2,
+      "description": "User can type a message, press Enter or click Send, and see an AI response streamed in",
+      "steps": [
+        "Navigate to the chat interface",
+        "Type 'Hello, how are you?' in the input box",
+        "Press Enter (or click Send)",
+        "Verify the user message appears in the chat area",
+        "Verify a loading/typing indicator appears",
+        "Verify an AI response streams in character by character",
+        "Verify the response is complete and coherent"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "Requires API integration with an LLM backend"
+    },
+    {
+      "id": "feat-003",
+      "category": "functional",
+      "priority": 3,
+      "description": "New Chat button creates a fresh conversation and clears the chat area",
+      "steps": [
+        "Send at least one message in the current conversation",
+        "Click the 'New Chat' button",
+        "Verify the chat area is cleared",
+        "Verify the welcome state is restored",
+        "Verify the new conversation appears in the sidebar"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-004",
+      "category": "functional",
+      "priority": 4,
+      "description": "Sidebar displays a list of previous conversations with titles",
+      "steps": [
+        "Create 3 different conversations with distinct topics",
+        "Verify all 3 conversations appear in the sidebar",
+        "Verify each conversation shows a title derived from its content",
+        "Verify conversations are ordered by most recent first"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "Titles should be auto-generated from the first user message"
+    },
+    {
+      "id": "feat-005",
+      "category": "functional",
+      "priority": 5,
+      "description": "Clicking a conversation in the sidebar loads its full message history",
+      "steps": [
+        "Create a conversation with at least 3 message exchanges",
+        "Switch to a new conversation",
+        "Click the original conversation in the sidebar",
+        "Verify all previous messages are displayed in order",
+        "Verify the conversation is fully scrollable"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-006",
+      "category": "visual",
+      "priority": 6,
+      "description": "Dark mode and light mode toggle with persistent preference",
+      "steps": [
+        "Verify the app starts in light mode by default",
+        "Click the theme toggle button",
+        "Verify the entire UI switches to dark mode (background, text, sidebar)",
+        "Refresh the page",
+        "Verify dark mode persists after refresh",
+        "Toggle back to light mode and verify it works"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "Use localStorage for persistence"
+    },
+    {
+      "id": "feat-007",
+      "category": "functional",
+      "priority": 7,
+      "description": "Markdown rendering in AI responses with code syntax highlighting",
+      "steps": [
+        "Ask the AI: 'Show me a Python hello world with explanation'",
+        "Verify headings, bold text, and lists render as formatted HTML",
+        "Verify code blocks have syntax highlighting",
+        "Verify inline code renders with monospace font and background",
+        "Verify links are clickable"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "Use a Markdown library like marked or remark"
+    },
+    {
+      "id": "feat-008",
+      "category": "functional",
+      "priority": 8,
+      "description": "Copy button on code blocks copies code to clipboard",
+      "steps": [
+        "Get an AI response containing a code block",
+        "Verify a 'Copy' button appears on the code block",
+        "Click the Copy button",
+        "Verify a success indicator appears (e.g., 'Copied!')",
+        "Paste into a text editor and verify the code is correct"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-009",
+      "category": "functional",
+      "priority": 9,
+      "description": "User can delete a conversation from the sidebar",
+      "steps": [
+        "Create a conversation with at least one message",
+        "Hover over the conversation in the sidebar",
+        "Click the delete button/icon",
+        "Verify a confirmation prompt appears",
+        "Confirm deletion",
+        "Verify the conversation is removed from the sidebar",
+        "Verify the chat area shows the welcome state"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-010",
+      "category": "functional",
+      "priority": 10,
+      "description": "User can rename a conversation title in the sidebar",
+      "steps": [
+        "Create a conversation with at least one message",
+        "Double-click (or click edit icon) on the conversation title in sidebar",
+        "Verify the title becomes editable",
+        "Type a new title",
+        "Press Enter to confirm",
+        "Verify the new title is displayed",
+        "Refresh the page and verify the title persists"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-011",
+      "category": "visual",
+      "priority": 11,
+      "description": "Responsive layout — sidebar collapses on mobile, chat area fills screen",
+      "steps": [
+        "View the app at desktop width (1200px+)",
+        "Verify sidebar and chat area are side by side",
+        "Resize to mobile width (375px)",
+        "Verify the sidebar collapses or becomes a hamburger menu",
+        "Verify the chat area fills the full screen width",
+        "Open the sidebar on mobile and verify it overlays the chat"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-012",
+      "category": "accessibility",
+      "priority": 12,
+      "description": "Full keyboard navigation — Tab through elements, Enter to send, Escape to close",
+      "steps": [
+        "Press Tab to navigate through all interactive elements",
+        "Verify focus indicators are visible on each element",
+        "Type a message and press Enter to send",
+        "Open sidebar menu and press Escape to close it",
+        "Verify screen reader landmarks are present (main, nav, etc.)"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-013",
+      "category": "performance",
+      "priority": 13,
+      "description": "Chat handles 100+ messages without lag or scroll jank",
+      "steps": [
+        "Create a conversation with 100+ message exchanges",
+        "Scroll up and down rapidly through the conversation",
+        "Verify no visible lag or frame drops",
+        "Send a new message and verify it appears without delay",
+        "Verify auto-scroll to bottom works on new messages"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "May require virtual scrolling for large conversations"
+    },
+    {
+      "id": "feat-014",
+      "category": "functional",
+      "priority": 14,
+      "description": "Error handling — network errors display user-friendly messages with retry option",
+      "steps": [
+        "Disconnect from the network (or stop the API server)",
+        "Send a message",
+        "Verify a user-friendly error message appears (not a stack trace)",
+        "Verify a 'Retry' button is shown",
+        "Restore the network connection",
+        "Click Retry",
+        "Verify the message is re-sent and a response is received"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    },
+    {
+      "id": "feat-015",
+      "category": "security",
+      "priority": 15,
+      "description": "Input sanitization — XSS via chat messages is prevented",
+      "steps": [
+        "Send a message containing: <script>alert('XSS')</script>",
+        "Verify the script tag is rendered as plain text, not executed",
+        "Send a message containing: <img onerror='alert(1)' src='x'>",
+        "Verify no JavaScript is executed",
+        "Inspect the DOM to verify the content is properly escaped"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": "Critical security feature — must be thoroughly tested"
+    }
+  ]
+}

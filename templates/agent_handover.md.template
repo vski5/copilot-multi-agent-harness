@@ -1,0 +1,55 @@
+# Agent Handover Log — {{PROJECT_NAME}}
+
+> This file records every agent role transition. Each entry provides context
+> for the NEXT agent about what was done, what's pending, and what to focus on.
+> **NEVER delete or overwrite existing entries. Always append.**
+
+---
+
+## Handover Format
+
+Each entry follows this structure:
+
+```
+### Handover #N — {{TIMESTAMP}}
+- **From:** [Agent Role]
+- **To:** [Agent Role]
+- **Feature:** feat-XXX
+- **Status:** [completed | in-progress | blocked | failed]
+- **Summary:** [What was done]
+- **Pending:** [What needs to happen next]
+- **Blockers:** [Any issues blocking progress]
+- **Files Changed:** [List of files modified]
+```
+
+---
+
+## Handover Log
+
+### Handover #1 — {{ISO_TIMESTAMP}}
+- **From:** Orchestrator
+- **To:** Planner
+- **Feature:** N/A (project initialization)
+- **Status:** in-progress
+- **Summary:** First session started. No feature_list.json found. Delegating to Planner for initial project decomposition.
+- **Pending:** Planner must create feature_list.json, init.sh, progress.md, and make initial git commit.
+- **Blockers:** None
+- **Files Changed:** None yet
+
+---
+
+<!--
+TEMPLATE — Copy for new handover entries:
+
+### Handover #N — {{TIMESTAMP}}
+- **From:** [Orchestrator | Planner | Coder | Tester | Reviewer]
+- **To:** [Orchestrator | Planner | Coder | Tester | Reviewer]
+- **Feature:** feat-XXX
+- **Status:** [completed | in-progress | blocked | failed]
+- **Summary:** [1-3 sentences about what was done]
+- **Pending:** [What the next agent should do]
+- **Blockers:** [Any known issues]
+- **Files Changed:** [file1.js, file2.css, ...]
+
+---
+-->

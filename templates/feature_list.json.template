@@ -1,0 +1,31 @@
+{
+  "project": "{{PROJECT_NAME}}",
+  "created_by": "Planner Agent",
+  "created_at": "{{ISO_TIMESTAMP}}",
+  "version": "1.0.0",
+  "metadata": {
+    "total_features": 0,
+    "passing_features": 0,
+    "failing_features": 0,
+    "last_updated": "{{ISO_TIMESTAMP}}",
+    "last_updated_by": "Planner Agent"
+  },
+  "features": [
+    {
+      "id": "feat-001",
+      "category": "functional",
+      "priority": 1,
+      "description": "{{FEATURE_DESCRIPTION}}",
+      "steps": [
+        "Step 1: {{VERIFICATION_STEP}}",
+        "Step 2: {{VERIFICATION_STEP}}",
+        "Step 3: {{VERIFICATION_STEP}}"
+      ],
+      "passes": false,
+      "implemented_by": null,
+      "tested_by": null,
+      "reviewed_by": null,
+      "notes": ""
+    }
+  ]
+}

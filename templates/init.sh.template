@@ -1,0 +1,97 @@
+#!/usr/bin/env bash
+# =============================================================================
+# init.sh — Development Environment Initialization Script
+# Project: {{PROJECT_NAME}}
+# Created by: Planner Agent
+# Last updated: {{ISO_TIMESTAMP}}
+#
+# This script is run at the START of every session to ensure the development
+# environment is healthy. It installs dependencies, starts the dev server,
+# and runs a basic smoke test.
+#
+# Usage: bash init.sh
+# =============================================================================
+
+set -euo pipefail
+
+echo "============================================"
+echo "  Multi-Agent Harness — Environment Init"
+echo "  Project: {{PROJECT_NAME}}"
+echo "============================================"
+
+# ---------- 1. Check prerequisites ----------
+echo ""
+echo "[1/5] Checking prerequisites..."
+
+# Uncomment and modify based on your project:
+# command -v node >/dev/null 2>&1 || { echo "ERROR: Node.js is required"; exit 1; }
+# command -v npm >/dev/null 2>&1 || { echo "ERROR: npm is required"; exit 1; }
+# command -v python3 >/dev/null 2>&1 || { echo "ERROR: Python 3 is required"; exit 1; }
+
+echo "  ✅ Prerequisites OK"
+
+# ---------- 2. Install dependencies ----------
+echo ""
+echo "[2/5] Installing dependencies..."
+
+# Uncomment and modify based on your project:
+# npm install --silent
+# pip install -r requirements.txt -q
+# go mod download
+
+echo "  ✅ Dependencies installed"
+
+# ---------- 3. Build (if applicable) ----------
+echo ""
+echo "[3/5] Building project..."
+
+# Uncomment and modify based on your project:
+# npm run build
+# make build
+
+echo "  ✅ Build complete (or not applicable)"
+
+# ---------- 4. Start dev server ----------
+echo ""
+echo "[4/5] Starting development server..."
+
+# Uncomment and modify based on your project:
+# Start server in background and save PID
+# npm run dev &
+# DEV_SERVER_PID=$!
+# echo "  Dev server PID: $DEV_SERVER_PID"
+# echo $DEV_SERVER_PID > .dev-server.pid
+
+# Wait for server to be ready
+# echo "  Waiting for server..."
+# for i in {1..30}; do
+#   if curl -s http://localhost:3000 > /dev/null 2>&1; then
+#     echo "  ✅ Dev server is running on http://localhost:3000"
+#     break
+#   fi
+#   if [ $i -eq 30 ]; then
+#     echo "  ❌ ERROR: Dev server failed to start within 30 seconds"
+#     exit 1
+#   fi
+#   sleep 1
+# done
+
+echo "  ✅ Dev server started (or not applicable)"
+
+# ---------- 5. Smoke test ----------
+echo ""
+echo "[5/5] Running smoke test..."
+
+# Uncomment and modify based on your project:
+# curl -s http://localhost:3000 | grep -q "<!DOCTYPE html>" || { echo "❌ Smoke test failed"; exit 1; }
+# npm test -- --grep "smoke" --reporter min
+# python3 -m pytest tests/smoke/ -q
+
+echo "  ✅ Smoke test passed (or not applicable)"
+
+# ---------- Summary ----------
+echo ""
+echo "============================================"
+echo "  ✅ Environment ready!"
+echo "  You may now proceed with development."
+echo "============================================"

@@ -1,0 +1,62 @@
+# Progress Log — {{PROJECT_NAME}}
+
+> This file is the chronological record of all work performed by the
+> multi-agent orchestrator harness. Every agent appends to this file.
+> **NEVER delete or overwrite existing entries.**
+
+---
+
+## Project Overview
+
+- **Project:** {{PROJECT_NAME}}
+- **Created:** {{ISO_TIMESTAMP}}
+- **Feature Count:** {{FEATURE_COUNT}}
+- **Status:** In Progress
+
+---
+
+## Session Log
+
+### Session 1 — {{DATE}}
+
+#### Orchestrator
+- Initialized project harness
+- Created feature_list.json with {{FEATURE_COUNT}} features
+- Delegated to Planner for initial feature decomposition
+
+#### Planner
+- Decomposed project specification into {{FEATURE_COUNT}} features
+- Assigned priorities based on dependencies and complexity
+- Created init.sh, progress.md, agent_handover.md
+- Initial git commit created
+
+#### Coder
+- *Pending assignment*
+
+#### Tester
+- *Pending assignment*
+
+#### Reviewer
+- *Pending assignment*
+
+---
+
+<!--
+TEMPLATE FOR NEW SESSION ENTRIES:
+Copy the block below and fill in details.
+
+### Session N — {{DATE}}
+
+#### Orchestrator
+- Read state: X/Y features passing
+- Delegated to [Role] for feat-XXX
+
+#### [Role]
+- [What was done]
+- [Outcome]
+
+#### Session End Status
+- Features passing: X/Y
+- Git state: clean/dirty
+- Next action: [recommendation]
+-->
